@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Unmaintained since I no longer have a reason to use it myself. I recommend https://github.com/vicinaehq/vicinae**
+
 <div align="center">
 
 <img align="center" width="128px" src="src-tauri/icons/icon.png" />
@@ -8,7 +11,7 @@ The fixed and simple clipboard manager for both Windows and Linux.
 <a href="https://github.com/0PandaDEV/Qopy/releases/download/v0.3.3/Qopy-0.3.3_x64.msi">
   <img src="./public/windows.png"> Windows (x64)
 </a>
-•
+·
 <a href="https://github.com/0PandaDEV/Qopy/releases/download/v0.3.3/Qopy-0.3.3_arm64.msi">
   Windows (arm64)
 </a>
@@ -16,11 +19,11 @@ The fixed and simple clipboard manager for both Windows and Linux.
 <a href="https://github.com/0PandaDEV/Qopy/releases/download/v0.3.3/Qopy-0.3.3.deb">
   <img src="./public/linux.png"> Linux (deb)
 </a>
-•
+·
 <a href="https://github.com/0PandaDEV/Qopy/releases/download/v0.3.3/Qopy-0.3.3.rpm">
   Linux (rpm)
 </a>
-•
+·
 <a href="https://github.com/0PandaDEV/Qopy/releases/download/v0.3.3/Qopy-0.3.3.AppImage">
   Linux (AppImage)
 </a>
@@ -28,7 +31,7 @@ The fixed and simple clipboard manager for both Windows and Linux.
 <a href="https://github.com/0PandaDEV/Qopy/releases/download/v0.3.3/Qopy-0.3.3_silicon.dmg">
   <img src="./public/apple.png"> macOS (Silicon)
 </a>
-•
+·
 <a href="https://github.com/0PandaDEV/Qopy/releases/download/v0.3.3/Qopy-0.3.3_intel.dmg">
   macOS (Intel)
 </a>
@@ -38,7 +41,7 @@ The fixed and simple clipboard manager for both Windows and Linux.
 
 </div>
 
-[discord »](https://discord.gg/invite/PEX37vvWyU)
+[discord »](https://discord.gg/8qUzCBydmC)
 
 > \[!IMPORTANT]
 >
